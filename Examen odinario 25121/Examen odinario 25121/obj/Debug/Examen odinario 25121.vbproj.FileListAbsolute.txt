@@ -1,0 +1,12 @@
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\bin\Debug\Examen odinario 25121.exe.config
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\bin\Debug\Examen odinario 25121.exe
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\bin\Debug\Examen odinario 25121.pdb
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\bin\Debug\Examen odinario 25121.xml
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen odinario 25121.vbprojAssemblyReference.cache
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen_odinario_25121.Form1.resources
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen_odinario_25121.Resources.resources
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen odinario 25121.vbproj.GenerateResource.cache
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen odinario 25121.vbproj.CoreCompileInputs.cache
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen odinario 25121.exe
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen odinario 25121.xml
+C:\DIEGO ASHER 25121\Examen odinario 25121\Examen odinario 25121\obj\Debug\Examen odinario 25121.pdb
